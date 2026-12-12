@@ -1,2 +1,1 @@
-# MyTestAzure1
-MyTestAzure1
+DevopStrainings
